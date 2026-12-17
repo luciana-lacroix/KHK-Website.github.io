@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply to KHK</title>
+<meta name="description" content="Kappa Eta Kappa, a co-ed engineering professional fraternity at the University of Michigan.">
+<link rel="icon" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=figma2">
+</head>
+<body data-page="apply">
+<a class="skip" href="#main">Skip to content</a>
+<header id="header"></header>
+<main id="main">
+<section class="dark pagehero"><div class="wrap"><p class="eyebrow">Application</p><h1>Apply to<br><strong>KHK.</strong></h1><p class="lead">Deadline: <span data-s="deadline"></span></p></div></section>
+<section class="band"><div class="wrap"><div class="loop" style="grid-template-columns:1fr"><div>
+<p id="applynote" role="status"></p>
+<form id="applyform" class="form" hidden>
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="200" required>
+<label for="email">Michigan email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="uniqname@umich.edu" pattern="[A-Za-z0-9._+\-]+@[Uu][Mm][Ii][Cc][Hh]\.[Ee][Dd][Uu]" title="Use your @umich.edu email" maxlength="200" required>
+<label for="year">Year</label><select id="year" name="year" required><option value="">Choose one</option><option>First year</option><option>Sophomore</option><option>Junior</option><option>Senior</option><option>Graduate student</option></select>
+<label for="major">Major or intended major</label><input id="major" name="major" maxlength="200" required>
+<label for="graduation">Expected graduation</label><input id="graduation" name="graduation" placeholder="Term and year" maxlength="100" required>
+<label for="link">Resume or LinkedIn link (optional)</label><input id="link" name="link" type="url" placeholder="https://" maxlength="500">
+<div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<div id="questions"></div>
+<button type="submit">Submit application <svg class="arr" viewBox="0 0 17 17" aria-hidden="true"><path d="M3.5 8.5h10M9 4l4.5 4.5L9 13"/></svg></button><p id="formstatus" class="status" role="alert"></p>
+</form></div></div></div></section>
+</main>
+<footer id="footer"></footer>
+<script src="js/config.js?v=figma2"></script>
+<script src="js/content.js?v=figma2"></script>
+<script src="js/effects.js?v=figma2"></script>
+<script src="js/site.js?v=figma2"></script>
+</body>
+</html>

@@ -1,16 +1,63 @@
-<!doctype html>
-<html lang="<!-- figma:lang -->">
-  <head>
-    <!-- figma:head-start -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><!-- figma:title --></title>
-    <!-- figma:head-end -->
-  </head>
-  <body>
-    <!-- figma:body-start -->
-    <div id="root"></div>
-    <script type="module" src="main.tsx"></script>
-    <!-- figma:body-end -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHK at Michigan</title>
+<meta name="description" content="Kappa Eta Kappa, a co-ed engineering professional fraternity at the University of Michigan.">
+<link rel="icon" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=figma2">
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<header id="header"></header>
+<main id="main">
+<section class="dark hero"><div class="wrap herogrid">
+<div><p class="eyebrow">Engineering professional fraternity</p>
+<h1><span data-s="hero_title"></span><br><strong data-s="hero_accent"></strong></h1>
+<p class="lead" data-s="hero_intro"></p>
+<div class="actions"><a class="btn" href="rush.html">Explore Rush <svg class="arr" viewBox="0 0 17 17" aria-hidden="true"><path d="M3.5 8.5h10M9 4l4.5 4.5L9 13"/></svg></a><a class="btn ghost" href="about.html">Learn About Us</a></div></div>
+<div class="art" aria-hidden="false"><div class="glass"></div><div class="emblem" id="emblem"></div>
+<div class="chip c1"><i>01</i>Professional growth</div><div class="chip c2"><i>02</i>Lifelong community</div>
+<span class="spark s1" aria-hidden="true">&#10022;</span><span class="spark s2" aria-hidden="true">&#10022;</span></div>
+</div></section>
+<section class="who"><div class="wrap whogrid">
+<div class="pic"><div id="whophoto"></div>
+<div class="badge"><b>UM</b><span>Ann Arbor,<br>Michigan</span></div>
+<div class="purpose"><small>Since 1923</small><strong>Driven by<br>purpose.</strong><svg viewBox="0 0 150 40" aria-hidden="true"><path d="M4 28c12-14 22-14 32-2s20 12 32-2 22-14 32-2 20 12 32-2 10-8 14-6"/></svg></div></div>
+<div class="copy"><p class="eyebrow">Who we are</p><h2>More than just<br>an organization.</h2>
+<p class="big">KHK brings together curious, motivated engineers who want more from their college experience.</p>
+<p class="small">Through professional development, academic support, networking, and genuine friendship, our members help each other become better engineers&mdash;and more thoughtful leaders.</p>
+<a class="textlink" href="about.html">Discover our story <svg class="arr" viewBox="0 0 17 17" aria-hidden="true"><path d="M3.5 8.5h10M9 4l4.5 4.5L9 13"/></svg></a></div>
+</div></section>
+<section class="net dark" style="background:var(--night)"><div class="wrap nethead"><div><p class="eyebrow">Our network</p><h2>Connected beyond campus.</h2></div>
+<p>Our community opens doors to alumni insight, professional mentorship, and career possibilities across the engineering landscape.</p></div>
+<div class="rows"><div class="tickerbox"><ul class="netrow" id="netrow1"></ul></div><div class="tickerbox"><ul class="netrow rev" id="netrow2"></ul></div></div>
+<p class="netnote" id="netnote"></p></section>
+<section class="joinwrap"><div class="wrap"><div class="join">
+<div class="copy"><p class="eyebrow" style="color:var(--lilac)">Your next chapter</p><h2 style="margin-top:26px">Find your people.<br><strong>Build your future.</strong></h2>
+<p>Meet KHK members, experience our community, and discover the professional and social opportunities waiting for you.</p>
+<a class="btn" href="rush.html">Explore Rush Information <svg class="arr" viewBox="0 0 17 17" aria-hidden="true"><path d="M3.5 8.5h10M9 4l4.5 4.5L9 13"/></svg></a></div>
+<div class="side"><div id="joinphoto"></div><span class="tagcard">One community.</span></div>
+</div></div></section>
+<section class="loopwrap"><div class="wrap"><div class="loop">
+<div><p class="eyebrow">Stay in the loop</p><h2>Interested in<br>joining KHK?</h2></div>
+<div><p class="intro">Get updates on upcoming rush events, recruitment details, and life in KHK.</p>
+<form id="mailform" class="mail">
+<div><label for="first">First name</label><input id="first" name="first" autocomplete="given-name" placeholder="First name" maxlength="100" required></div>
+<div><label for="last">Last name</label><input id="last" name="last" autocomplete="family-name" placeholder="Last name" maxlength="100" required></div>
+<div class="full"><label for="mailemail">Email address</label><div class="row"><input id="mailemail" name="email" type="email" autocomplete="email" placeholder="you@umich.edu" maxlength="200" required><button type="submit">Join Our Mailing List <svg class="arr" viewBox="0 0 17 17" aria-hidden="true"><path d="M3.5 8.5h10M9 4l4.5 4.5L9 13"/></svg></button></div></div>
+<div class="trap" aria-hidden="true"><label for="mailweb">Leave this empty</label><input id="mailweb" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="fine" id="mailstatus" role="status">We'll only use this to send KHK updates.</p>
+</form></div></div></div></section>
+</main>
+<footer id="footer"></footer>
+<script src="js/config.js?v=figma2"></script>
+<script src="js/content.js?v=figma2"></script>
+<script src="js/effects.js?v=figma2"></script>
+<script src="js/site.js?v=figma2"></script>
+</body>
 </html>
